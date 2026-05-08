@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>技术细节</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">SmartBin</div>
+        <div class="nav-links">
+            <a href="index.html" class="lang-zh">← 返回首页</a><a href="index.html" class="lang-en">← Back</a>
+            <button onclick="switchLang('zh')">中</button>
+            <button onclick="switchLang('en')">EN</button>
+        </div>
+    </nav>
+
+    <section class="content">
+        <h2 class="lang-zh">核心技术展示</h2>
+        <h2 class="lang-en">Core Technology</h2>
+        
+        <video controls>
+            <source src="demo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="info-text">
+            <ul class="lang-zh">
+                <li>主控单元：高性能嵌入式微控制器</li>
+                <li>传感器方案：红外飞行时间 (ToF) 传感器</li>
+                <li>执行机构：520 系列直流减速电机</li>
+            </ul>
+            <ul class="lang-en">
+                <li>Controller: High-performance MCU</li>
+                <li>Sensors: IR Time-of-Flight (ToF)</li>
+                <li>Actuator: 520 DC Geared Motor</li>
+            </ul>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
